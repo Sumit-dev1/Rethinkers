@@ -121,7 +121,7 @@ export function MandatesPage() {
             <ul className="flex flex-wrap gap-3" aria-label="Investor and fund network">
               {INVESTOR_NETWORK.map((name) => (
                 <li key={name}>
-                  <Badge tone="neutral" dot={false}>
+                  <Badge tone="neutral" dot={false} className="!whitespace-normal">
                     {name}
                   </Badge>
                 </li>

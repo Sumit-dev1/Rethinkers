@@ -8,7 +8,10 @@ import { SectionHeader, SubHead } from '../components/shared/SectionHeader';
 import { Badge, type BadgeTone } from '../components/ui/Badge';
 import { ButtonLink } from '../components/ui/Button';
 import { CONTACT_EMAIL, SITE_CONFIG } from '../data/siteConfig';
-import { ALSO_ADVISED, FEATURED_CASES, RECENT_MANDATES } from '../data/engagements';
+import { ALSO_ADVISED, FEATURED_CASES, MANDATES, RECENT_MANDATES } from '../data/engagements';
+
+// Mandates not named on the home page, counted from the data so it never drifts.
+const MORE_MANDATES = MANDATES.length - RECENT_MANDATES.length - ALSO_ADVISED.length;
 
 /* ── Content (Figma Screen/Home, Handoff v3) ─────────────────────────────── */
 
@@ -263,7 +266,7 @@ export function HomePage() {
           <div className="flex flex-col gap-8 lg:gap-12">
             <SubHead id="recent-mandates" title="Recent mandates" note="From 35+ startup and enterprise engagements" />
             <MandateCarousel items={RECENT_MANDATES} labelledBy="recent-mandates" />
-            <p className="text-body-sm text-muted">Also advised: {ALSO_ADVISED.join(' · ')} · and 20+ more</p>
+            <p className="text-body-sm text-muted">Also advised: {ALSO_ADVISED.join(' · ')} · and {MORE_MANDATES} more</p>
           </div>
         </div>
       </section>
