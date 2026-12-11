@@ -1,4 +1,4 @@
-import { Check, Cpu, Layers, TrendingUp, type LucideIcon } from 'lucide-react';
+import { Check, Landmark, Layers, TrendingUp, type LucideIcon } from 'lucide-react';
 import { PageMeta } from '../components/layout/PageMeta';
 import { INQUIRY_FORM_PATH } from '../components/layout/navLinks';
 import { FeaturedCaseCard } from '../components/shared/MandateCard';
@@ -8,68 +8,66 @@ import { SectionHeader, SubHead } from '../components/shared/SectionHeader';
 import { Badge, type BadgeTone } from '../components/ui/Badge';
 import { ButtonLink } from '../components/ui/Button';
 import { CONTACT_EMAIL, SITE_CONFIG } from '../data/siteConfig';
-import { ALSO_ADVISED, FEATURED_CASES, MANDATES, RECENT_MANDATES } from '../data/engagements';
+import { ALSO_ADVISED, FEATURED_CASES, INVESTOR_NETWORK, MANDATES, RECENT_MANDATES } from '../data/engagements';
 
 // Mandates not named on the home page, counted from the data so it never drifts.
-const MORE_MANDATES = MANDATES.length - RECENT_MANDATES.length - ALSO_ADVISED.length;
+// Featured mandates (LedX) are shown above, so they are left out of the count.
+const MORE_MANDATES = MANDATES.filter((m) => !m.featured).length - RECENT_MANDATES.length - ALSO_ADVISED.length;
 
 /* ── Content (Figma Screen/Home, Handoff v3) ─────────────────────────────── */
 
-const PILLARS: { index: string; name: string; badge: string; tone: BadgeTone; body: string; highlight?: boolean }[] = [
-  { index: '01', name: 'Astute Group', badge: 'Since 2003', tone: 'neutral', body: 'Technology and product engineering. Mobile VAS and On-Device Portals that reached 16M+ users.' },
-  { index: '02', name: 'Rethinkers Advisory', badge: 'Studio', tone: 'saffron', body: 'Venture building, Crystal IT Park incubation and family-business strategy.', highlight: true },
-  { index: '03', name: 'Niraga Capital', badge: 'Since 2023', tone: 'mint', body: 'M&A, equity and debt fundraising, and pre-IPO advisory.' },
+const AUDIENCES: { index: string; name: string; badge: string; tone: BadgeTone; body: string; highlight?: boolean }[] = [
+  { index: '01', name: 'Startup founders', badge: 'Seed–growth', tone: 'saffron', body: 'Equity and debt raising, investor readiness, deal structuring and VC, angel & institutional outreach.', highlight: true },
+  { index: '02', name: 'Fund managers & LPs', badge: 'FoF', tone: 'brand', body: 'FoF structuring, LP/GP strategy and deployment across the VC and angel fund ecosystem.' },
+  { index: '03', name: 'Family houses', badge: 'Family office', tone: 'mint', body: 'Family office setup, startup and fund allocation, modernization, governance and generational transitions.' },
 ];
 
 const METRICS: { value: string; caption: string; bar: string }[] = [
-  { value: '14', caption: 'ventures launched across the group', bar: 'bg-saffron' },
-  { value: '16M+', caption: 'users reached on Astute platforms', bar: 'bg-mint' },
-  { value: '20+', caption: 'years of founder track record', bar: 'bg-brand' },
   { value: '35+', caption: 'startup mandates advised', bar: 'bg-saffron' },
+  { value: '20+', caption: 'years of founder track record', bar: 'bg-brand' },
+  { value: String(INVESTOR_NETWORK.length), caption: 'VC funds, angel platforms & investors in our network', bar: 'bg-mint' },
+  { value: '3', caption: 'offices across Indore, Mumbai and the UAE', bar: 'bg-saffron' },
 ];
 
 const CAPABILITIES: { icon: LucideIcon; iconBg: string; owner: string; title: string; lead: string; bullets: string[]; footer: string }[] = [
   {
-    icon: Layers,
+    icon: TrendingUp,
     iconBg: 'bg-saffron-subtle',
-    owner: 'Rethinkers Advisory',
-    title: 'Venture Studio',
-    lead: 'End-to-end venture building, from first idea to exit.',
+    owner: 'For startup founders',
+    title: 'Startup Fundraising',
+    lead: 'End-to-end capital raising for seed to growth-stage startups: financial modeling, valuation, pitch & data-room readiness, and curated introductions to VCs, angel networks, and institutional investors.',
     bullets: [
-      'Zero-to-one ideation, architecture and team assembly',
-      'Founding teams paired with tier-2 engineering talent',
-      'Incubation at Crystal IT Park (SRIJAN), Indore',
-      'Idea valuation, SPV structuring and consortium design',
+      'Equity and debt raising',
+      'Investor readiness and deal structuring',
+      'VC, angel and institutional outreach',
     ],
     footer: 'Delivered by Rethinkers Advisory LLP',
   },
   {
-    icon: TrendingUp,
-    iconBg: 'bg-mint-subtle',
-    owner: 'Rethinkers × Niraga Capital',
-    title: 'Strategic & Capital Advisory',
-    lead: 'Guidance for family business houses and growth-stage founders.',
+    icon: Layers,
+    iconBg: 'bg-brand-subtle',
+    owner: 'For fund managers & LPs',
+    title: 'Fund of Funds (FoF) Setup',
+    lead: 'Structuring and strategic advisory for Fund of Funds vehicles—connecting institutional and family capital with high-performing early-stage VC funds, micro-VCs, and co-investment platforms.',
     bullets: [
-      'Next-gen leaders launching tech-led ventures',
-      'Modernizing and scaling legacy family businesses',
-      'Equity and debt fundraising, M&A and pre-IPO readiness',
-      'Generational handovers balanced across the 3Ps',
+      'Fund of Funds structuring',
+      'LP / GP strategy',
+      'VC and angel fund ecosystem deployment',
     ],
-    footer: 'Capital execution with Niraga Capital Pvt. Ltd.',
+    footer: 'Delivered by Rethinkers Advisory LLP',
   },
   {
-    icon: Cpu,
-    iconBg: 'bg-brand-subtle',
-    owner: 'Astute Group',
-    title: 'Tech & AI Execution',
-    lead: 'Product engineering that has shipped at telecom scale since 2003.',
+    icon: Landmark,
+    iconBg: 'bg-mint-subtle',
+    owner: 'For family business houses',
+    title: 'Family House Setup & Advisory',
+    lead: 'Setting up structured Family Offices / Family Houses from the ground up: investment policy design, private-market & startup allocation, legacy business modernization, and generational handovers.',
     bullets: [
-      'Mobile VAS and On-Device Portals for 8+ telcos',
-      'Pre-call video ad platform with 100M+ HD ads served',
-      'Energy IoT for substation and transformer monitoring',
-      'Practical AI and digital tooling for operating businesses',
+      'Family office setup and governance',
+      'Direct startup and fund allocation',
+      'Generational transitions balanced across the 3Ps',
     ],
-    footer: 'Engineered by Astute Group',
+    footer: 'Delivered by Rethinkers Advisory LLP',
   },
 ];
 
@@ -83,28 +81,16 @@ const PROFILES = [
     credentials: [
       'Immediate Past President, TiE Indore',
       'Mentor of Change, NITI Aayog',
+      'Leadership & Advisory team, LedX',
       'Governing & Advisory Board, PIBM Indore',
       'Author, “Magic of AI in 6 letters & a GSheet!”',
-    ],
-  },
-  {
-    initials: 'VJ',
-    name: 'Vijay Jain',
-    title: 'Co-Founder, Astute Group',
-    bio: 'Co-founded the group’s technology and product engineering pillar in 2003.',
-    chips: ['Astute Group', 'Since 2003'],
-    credentials: [
-      'Co-founder, Astute Systems Technology',
-      'Advisory Board, Viha Tech Software Solutions',
-      'Mobile VAS platforms for 8+ telecom operators',
     ],
   },
 ];
 
 const MILESTONES = [
-  { year: '2003', title: 'Astute Systems founded', detail: 'Mobile VAS and On-Device Portals for 8+ telcos.' },
-  { year: '2012', title: 'M-AdCall launched', detail: 'Named IAMAI Startup of the Year in 2015.' },
-  { year: '2023', title: 'Niraga Capital founded', detail: 'M&A, fundraising and pre-IPO advisory.' },
+  { year: '2003', title: 'Astute Group founded', detail: 'The promoter group behind Rethinkers, in Indore.' },
+  { year: '2015', title: 'Social Worth Technologies', detail: 'Founding-stage leadership role, 2015–17.' },
   { year: '2026', title: 'TiE Global Summit in Indore', detail: 'TiE Indore selected to host the 11th edition.' },
 ];
 
@@ -129,8 +115,8 @@ export function HomePage() {
   return (
     <>
       <PageMeta
-        title="Venture Studio, Strategic Advisory & Capital"
-        description="Rethinkers Advisory LLP (Indore, India) builds technology-led startups from ideation to exit and advises family business houses on modernization, capital allocation, and generational transitions."
+        title="Startup Fundraising, Fund of Funds & Family Office Advisory"
+        description="Rethinkers Advisory LLP (Indore, Mumbai, UAE) is a consulting and capital advisory firm for startup founders, fund managers and family business houses: startup fundraising, Fund of Funds setup and family office advisory."
       />
 
       {/* Hero */}
@@ -138,15 +124,15 @@ export function HomePage() {
         <div className="container-x">
           <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-[minmax(0,1fr)_400px] lg:gap-12 xl:grid-cols-[minmax(0,720px)_minmax(0,1fr)]">
             <div className="flex flex-col gap-6">
-              <Badge tone="brand" className="self-start whitespace-normal">
-                Venture studio &amp; strategic advisory · Indore
+              <Badge tone="brand" className="self-start !whitespace-normal">
+                Consulting &amp; capital advisory · Indore · Mumbai · UAE
               </Badge>
               <h1 id="hero-title" className="text-m-display text-heading sm:text-[52px] sm:leading-[60px] lg:text-display">
-                Some problems need more than advice. They need <span className="accent-italic">the right people.</span>
+                Capital advisory for founders, funds and <span className="accent-italic">family houses.</span>
               </h1>
               <p className="text-m-body-lg text-body lg:text-body-lg">
-                We build technology-led startups from ideation to exit, and advise family business houses on
-                modernization, capital and generational transitions.
+                We help startups raise equity and debt, set up and advise Fund of Funds vehicles, and build structured
+                family offices that invest in startups and funds while modernizing the legacy business.
               </p>
               <div className="flex flex-col gap-4">
                 <div className="flex flex-col gap-4 sm:flex-row sm:items-center">
@@ -154,7 +140,7 @@ export function HomePage() {
                     Start a conversation
                   </ButtonLink>
                   <ButtonLink to="/mandates" variant="secondary" className="sm:min-h-[56px]">
-                    See our track record
+                    See our mandates
                   </ButtonLink>
                 </div>
                 <p className="flex items-start gap-3 text-body-sm text-muted">
@@ -166,14 +152,14 @@ export function HomePage() {
 
             <div className="flex flex-col gap-4 rounded-xl border border-line bg-subtle p-4 sm:p-6">
               <div className="flex flex-wrap items-center justify-between gap-2">
-                <p className="label text-brand">One group · three pillars</p>
+                <p className="label text-brand">Who we work with</p>
                 <p className="text-body-sm text-muted">{SITE_CONFIG.footprint}</p>
               </div>
-              <ul className="flex flex-col gap-4">
-                {PILLARS.map((p) => (
+              <ul className="flex flex-col gap-3">
+                {AUDIENCES.map((p) => (
                   <li
                     key={p.name}
-                    className={`flex flex-col gap-3 rounded-lg bg-canvas p-5 ${
+                    className={`flex flex-col gap-2 rounded-lg bg-canvas p-4 ${
                       p.highlight ? 'border-[1.5px] border-brand shadow-raised' : 'border border-line shadow-card'
                     }`}
                   >
@@ -191,7 +177,7 @@ export function HomePage() {
             </div>
           </div>
 
-          <dl className="mt-12 grid grid-cols-2 gap-x-6 gap-y-8 border-t border-line pt-8 lg:grid-cols-4 lg:gap-8">
+          <dl className="mt-10 grid grid-cols-2 gap-x-6 gap-y-8 border-t border-line pt-8 lg:grid-cols-4 lg:gap-8">
             {METRICS.map((m) => (
               <div key={m.caption} className="flex flex-col gap-2">
                 <span className={`h-1 w-8 rounded-[2px] ${m.bar}`} aria-hidden="true" />
@@ -209,8 +195,8 @@ export function HomePage() {
           <SectionHeader
             id="capabilities-title"
             eyebrow="What we do"
-            title={'Three pillars.\nOne venture-building engine.'}
-            lead="Every mandate draws on the whole group: a venture studio, a capital desk and an engineering team that has shipped at telecom scale."
+            title={'Three specialties.\nOne capital advisory desk.'}
+            lead="Every mandate is led by Rethinkers Advisory LLP: founders, angel investors and ecosystem mentors who work hands-on with capital."
           />
           <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
             {CAPABILITIES.map(({ icon: Icon, ...c }) => (
@@ -246,8 +232,8 @@ export function HomePage() {
               id="mandates-title"
               className=""
               eyebrow="Selected mandates & case studies"
-              title={'Built, backed and advised\nby the group.'}
-              lead="Ventures we built ourselves, and mandates we have taken on for founders, enterprises and family businesses across India."
+              title={'Advised, backed and\nstructured by our team.'}
+              lead="Mandates we have taken on for founders, enterprises and family businesses across India."
             />
             <ButtonLink to="/mandates" variant="ghost" arrow className="self-start lg:self-end">
               See all mandates
@@ -255,8 +241,8 @@ export function HomePage() {
           </div>
 
           <div className="flex flex-col gap-8 lg:gap-12">
-            <SubHead title="Group track record" note="Ventures built in-house" />
-            <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+            <SubHead title="Featured engagements" note="Advisory, capital and incubation" />
+            <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
               {FEATURED_CASES.map((c) => (
                 <FeaturedCaseCard key={c.name} item={c} />
               ))}
@@ -277,10 +263,10 @@ export function HomePage() {
           <SectionHeader
             id="leadership-title"
             eyebrow="Leadership & pedigree"
-            title={'Operators first.\nTwenty years of building.'}
-            lead="The founders have built mobile, digital, IoT and fintech businesses since 2003, with offices across Indore, Mumbai and the UAE."
+            title={'Founders and investors first.\nTwenty years of building.'}
+            lead="Our team has founded, advised and backed businesses since 2003, with offices across Indore, Mumbai and the UAE."
           />
-          <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
             {PROFILES.map((p) => (
               <article key={p.name} className="flex flex-col gap-6 rounded-xl border border-line bg-canvas p-6 shadow-card lg:p-8">
                 <div className="flex items-center gap-4">
@@ -309,7 +295,7 @@ export function HomePage() {
               </article>
             ))}
 
-            <article className="flex flex-col gap-6 rounded-xl border border-line bg-canvas p-6 shadow-card md:col-span-2 lg:col-span-1 lg:p-8">
+            <article className="flex flex-col gap-6 rounded-xl border border-line bg-canvas p-6 shadow-card lg:p-8">
               <div className="flex flex-col gap-2">
                 <p className="label text-brand">Since 2003</p>
                 <h3 className="text-h4 text-heading">Group pedigree</h3>
@@ -349,13 +335,13 @@ export function HomePage() {
         <div className="container-x">
           <div className="flex flex-col gap-10 rounded-xl bg-brand p-8 shadow-raised lg:flex-row lg:items-center lg:gap-12 lg:p-16">
             <div className="flex flex-1 flex-col gap-4">
-              <p className="label text-brand-border">For founders and family business promoters</p>
+              <p className="label text-brand-border">For founders, fund managers and family houses</p>
               <h2 id="cta-title" className="text-m-h2 text-white lg:text-h2">
                 Some opportunities need more than capital.
               </h2>
               <p className="text-m-body-lg text-brand-border lg:text-body-lg">
-                Whether you are raising your next round or planning the next generation of a family business, it starts
-                with one conversation.
+                Whether you are raising your next round, structuring a Fund of Funds or setting up a family office, it
+                starts with one conversation.
               </p>
             </div>
             <div className="flex shrink-0 flex-col items-stretch gap-4 sm:items-center">

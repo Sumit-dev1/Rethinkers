@@ -39,7 +39,7 @@ export function EcosystemPage() {
     <>
       <PageMeta
         title="The Network — Six Interconnected Clusters"
-        description="Explore Rethinkers Advisory LLP’s six ecosystem clusters across 5,200+ core nodes and 6,000+ relationships connecting founders, investors, family offices, operators, corporates, and AI/tech."
+        description="Explore Rethinkers Advisory LLP’s six ecosystem clusters across 5,200+ core nodes and 6,000+ relationships connecting founders, investors, family offices, operators, corporates, and sector specialists."
       />
 
       <Section compact>
@@ -50,7 +50,7 @@ export function EcosystemPage() {
               Six interconnected networks.
             </h1>
             <p className="mt-4 text-[17px] leading-[1.7] text-fg-soft">
-              Select any of the six clusters, or the three group pillars, to see how Rethinkers aligns
+              Select any of the six clusters, or the two group pillars, to see how Rethinkers aligns
               builders, allocators, and enterprise counterparties.
             </p>
           </div>

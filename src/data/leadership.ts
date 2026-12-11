@@ -16,11 +16,11 @@ export const LEADER_PROFILE = {
   name: 'Jay (Kumar) Jain',
   title: 'CEO, Rethinkers Advisory LLP · Co-Founder, Astute Group',
   din: '00054343',
-  coFounderLinkage: 'Co-Founded Astute Group & Viha Tech Advisory alongside Vijay Jain',
+  coFounderLinkage: 'Co-Founded Astute Group alongside Vijay Jain',
   bio:
-    'A serial entrepreneur, angel investor, and founder’s coach who entered business at age 14. Over 20+ years, he has built and advised ventures spanning telecom VAS (16M+ users), mobile video advertising (m-AdCall), power-sector IoT (Shark Vision / Astute Energy), consumer FinTech (early Director/Designated Partner at Social Worth / EarlySalary), government incubation at Crystal IT Park (SRIJAN), and M&A advisory alongside Niraga Capital.',
+    'A serial entrepreneur, angel investor, and founder’s coach who entered business at age 14. Over 20+ years he has founded and advised businesses, held a founding-stage leadership role in consumer FinTech (Social Worth / EarlySalary, 2015–17), run government incubation at Crystal IT Park (SRIJAN), and advised 35+ startup mandates on fundraising and M&A.',
   credentials: [
-    'Entered entrepreneurship at age 14; 20+ years building and scaling technology ventures',
+    'Entered entrepreneurship at age 14; 20+ years founding, advising and backing businesses',
     'Master’s in Finance & CA (Inter) qualification',
     'IIM Indore Orientation Program credential',
     'Author of “Magic of AI in 6 letters & a GSheet!”',
@@ -63,12 +63,12 @@ export const INSTITUTIONAL_BOARDS: InstitutionalBoard[] = [
     sourceUrl: 'https://pibmindore.ac.in/Governing-Board-Advisory-Board.html',
   },
   {
-    id: 'viha-tech',
-    organization: 'Viha Tech Software Solutions',
-    role: 'Advisory Board Member',
+    id: 'ledx',
+    organization: 'LedX',
+    role: 'Leadership & Advisory Team',
     description:
-      'Strategic software and technology advisory alongside Astute Group co-founder Vijay Jain.',
-    sourceUrl: 'https://vihatech.co/company/advisory',
+      'Strategic consulting, fundraising advisory, and Advisory Board leadership for an online legal education platform imparting practical legal courses and certifications across India.',
+    sourceUrl: 'https://courses.ledx.law/our_team/jay-jain/',
   },
 ];
 
@@ -76,17 +76,17 @@ export const OPERATOR_BENCH: OperatorArchetype[] = [
   {
     title: 'Seasoned Founders',
     description:
-      'Entrepreneurs who have navigated zero-to-one product builds, telecom/enterprise distribution, and real operating cycles.',
+      'Entrepreneurs who have raised capital, built businesses and lived through real operating cycles.',
   },
   {
-    title: 'Tier-2 Engineering Talent',
+    title: 'Investor & Fund Network',
     description:
-      'Young technical builders from Central India paired with experienced leadership teams to disrupt unorganized markets.',
+      'VC funds, angel platforms and investors we work with on startup fundraising and Fund of Funds mandates.',
   },
   {
     title: 'Corporate Finance & M&A Leads',
     description:
-      'Transaction specialists via Niraga Capital handling valuations, SPV structuring, equity/debt raises, and pre-IPO readiness.',
+      'Transaction specialists handling valuations, SPV structuring, equity/debt raises, and pre-IPO readiness.',
   },
   {
     title: 'Institutional & Academic Mentors',

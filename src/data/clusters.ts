@@ -28,15 +28,15 @@ export const PILLAR_CONVERGENCE_NODES: Record<string, ConvergenceNodeMeta> = {
     code: 'PL_01',
     label: 'Astute Group',
     shortLabel: 'Astute Group',
-    subLabel: 'TECH & IOT',
+    subLabel: 'PROMOTER GROUP',
     badge: 'Pillar 01 · Est. 2003',
     summary:
-      'Technology and product engineering pillar behind On-Device Portals (16M+ users across 8+ telcos), pre-call video ads (m-AdCall, 7.6M+ users), and Madhya Pradesh power-sector IoT.',
+      'Promoter group of Rethinkers Advisory LLP, founded in Indore in 2003, bringing two decades of founder and operating experience to every mandate.',
     valueProp:
-      'Brings two decades of production telecom, mobile platform, and industrial IoT engineering into emerging ventures and corporate modernization mandates.',
+      'Lends founder-operator judgment to diligence, governance and board conversations across startup, fund and family-office mandates.',
     inflectionPoints: [
-      'Architecting scalable mobile, web, and IoT systems with tier-2 engineering discipline.',
-      'Supporting technical validation and digital product buildouts for studio ventures.',
+      'Operator-led diligence on startup fundraising and fund mandates.',
+      'Governance and board perspective for founders and family business houses.',
     ],
     connectedIds: ['founders', 'operators', 'corporates', 'ai-tech'],
     connectedLabels: ['Founders', 'Operators & Advisors', 'Corporates', 'AI & Technology'],
@@ -47,15 +47,15 @@ export const PILLAR_CONVERGENCE_NODES: Record<string, ConvergenceNodeMeta> = {
     code: 'PL_02',
     label: 'Rethinkers Advisory LLP',
     shortLabel: 'Rethinkers LLP',
-    subLabel: 'STUDIO & ADVISORY',
+    subLabel: 'CAPITAL ADVISORY',
     badge: 'Pillar 02 · Indore HQ',
     summary:
-      'Startup venture studio, MP Government Crystal IT Park (SRIJAN) incubation operator, family-business consulting firm, SPV architect, and founder coaching partner.',
+      'Consulting and capital advisory firm for startup fundraising, Fund of Funds (FoF) setup and family office setup, and MP Government Crystal IT Park (SRIJAN) incubation operator.',
     valueProp:
-      'Serves as the strategic convergence hub aligning founders, promoter families, incubation institutions, and capital partners.',
+      'Serves as the convergence hub aligning founders, fund managers, family business houses and capital partners.',
     inflectionPoints: [
-      'End-to-end venture building from ideation to commercial scale and exit.',
-      'Family business transitions, next-gen venture launches, and SPV structuring.',
+      'End-to-end startup fundraising, from investor readiness to curated VC, angel and institutional introductions.',
+      'Fund of Funds structuring, LP/GP strategy, and family office setup and governance.',
     ],
     connectedIds: ['founders', 'investors', 'family-offices', 'operators', 'corporates', 'ai-tech'],
     connectedLabels: [
@@ -67,25 +67,6 @@ export const PILLAR_CONVERGENCE_NODES: Record<string, ConvergenceNodeMeta> = {
       'AI & Technology',
     ],
   },
-  niraga: {
-    id: 'niraga',
-    kind: 'pillar',
-    code: 'PL_03',
-    label: 'Niraga Capital Pvt. Ltd.',
-    shortLabel: 'Niraga Capital',
-    subLabel: 'M&A & CAPITAL',
-    badge: 'Pillar 03 · Indore · Mumbai · UAE',
-    summary:
-      'Corporate finance and transaction advisory arm executing M&A, institutional equity and debt fundraising, real estate financing, and pre-IPO advisory across Indore, Mumbai, and UAE.',
-    valueProp:
-      'Converts strategic alignment into executable capital transactions—bridging Central India enterprises with Mumbai and UAE financial institutions.',
-    inflectionPoints: [
-      'M&A advisory, growth equity/debt syndication, and structured real estate financing.',
-      'Pre-IPO preparation and capital structure optimization for scaling businesses.',
-    ],
-    connectedIds: ['investors', 'family-offices', 'corporates', 'founders'],
-    connectedLabels: ['Investors & VCs', 'Family Offices', 'Corporates', 'Founders'],
-  },
 };
 
 export const ECOSYSTEM_CLUSTERS: ConvergenceNodeMeta[] = [
@@ -95,20 +76,20 @@ export const ECOSYSTEM_CLUSTERS: ConvergenceNodeMeta[] = [
     code: 'CL_01',
     label: 'Founders',
     shortLabel: 'Founders',
-    subLabel: 'VENTURE BUILD',
+    subLabel: 'FUNDRAISING',
     badge: 'Cluster 01 · 1,180 Nodes',
     nodeCount: 1180,
     summary:
-      'High-conviction builders paired with experienced co-founding judgment, tier-2 engineering talent, Crystal IT Park incubation heritage, and capital readiness.',
+      'Seed to growth-stage founders preparing to raise equity or debt, backed by Crystal IT Park incubation heritage and investor-readiness support.',
     valueProp:
-      'We work alongside founders from ideation through commercial scale and exit—diagnosing product, talent, or capital bottlenecks before they stall momentum.',
+      'We work alongside founders on financial modeling, valuation, pitch and data-room readiness, and curated investor introductions.',
     inflectionPoints: [
-      'Pairing seasoned entrepreneurial leadership with young tier-2 engineering teams.',
+      'Investor readiness: financial model, valuation, pitch and data room.',
       'Moving from early product traction to institutional revenue and capital readiness.',
       'Structuring consortium partnerships, SPVs, and M&A exit pathways.',
     ],
-    connectedIds: ['astute', 'rethinkers', 'niraga'],
-    connectedLabels: ['Astute Group', 'Rethinkers Advisory LLP', 'Niraga Capital Pvt. Ltd.'],
+    connectedIds: ['astute', 'rethinkers'],
+    connectedLabels: ['Astute Group', 'Rethinkers Advisory LLP'],
   },
   {
     id: 'investors',
@@ -120,7 +101,7 @@ export const ECOSYSTEM_CLUSTERS: ConvergenceNodeMeta[] = [
     badge: 'Cluster 02 · 940 Nodes',
     nodeCount: 940,
     summary:
-      'Angel networks, institutional venture funds, and growth allocators connected through TiE Indore (100+ Charter Members) and Niraga Capital mandates.',
+      'Angel networks, institutional venture funds, and growth allocators connected through TiE Indore (100+ Charter Members) and Rethinkers fundraising mandates.',
     valueProp:
       'Connects thesis-driven capital with operator-vetted ventures, co-investment SPVs, and growth-stage corporate finance transactions.',
     inflectionPoints: [
@@ -128,8 +109,8 @@ export const ECOSYSTEM_CLUSTERS: ConvergenceNodeMeta[] = [
       'Operator-led commercial and technical diligence prior to capital commitment.',
       'Co-structuring follow-on syndication, debt/equity rounds, and pre-IPO pathways.',
     ],
-    connectedIds: ['rethinkers', 'niraga'],
-    connectedLabels: ['Rethinkers Advisory LLP', 'Niraga Capital Pvt. Ltd.'],
+    connectedIds: ['rethinkers'],
+    connectedLabels: ['Rethinkers Advisory LLP'],
   },
   {
     id: 'family-offices',
@@ -137,20 +118,20 @@ export const ECOSYSTEM_CLUSTERS: ConvergenceNodeMeta[] = [
     code: 'CL_03',
     label: 'Family Offices',
     shortLabel: 'Family Offices',
-    subLabel: 'NEXT-GEN & LEGACY',
+    subLabel: 'FAMILY OFFICE SETUP',
     badge: 'Cluster 03 · 520 Nodes',
     nodeCount: 520,
     summary:
-      'Multi-generational business families and promoter offices navigating next-gen venture creation, technology alignment, modernization, and succession.',
+      'Multi-generational business families setting up family offices, allocating to startups and funds, modernizing legacy businesses and planning succession.',
     valueProp:
-      'Helps established family business houses launch new-age ventures for next-gen leaders while safeguarding core legacy stewardship and executing smooth handovers.',
+      'Helps family business houses build structured family offices from the ground up while safeguarding legacy stewardship and executing smooth handovers.',
     inflectionPoints: [
-      'Designing next-generation venture studios or technology arms alongside legacy holdings.',
-      'Aligning family-office direct investments with vetted emerging technology themes.',
+      'Setting up structured family offices with a clear investment policy.',
+      'Allocating directly into startups and early-stage VC funds.',
       'Navigating generational transitions and corporate governance with Anekantfication.',
     ],
-    connectedIds: ['rethinkers', 'niraga'],
-    connectedLabels: ['Rethinkers Advisory LLP', 'Niraga Capital Pvt. Ltd.'],
+    connectedIds: ['rethinkers'],
+    connectedLabels: ['Rethinkers Advisory LLP'],
   },
   {
     id: 'operators',
@@ -168,7 +149,7 @@ export const ECOSYSTEM_CLUSTERS: ConvergenceNodeMeta[] = [
     inflectionPoints: [
       'Providing hands-on founder coaching and incubation mentorship (Crystal IT Park / AIC-Prestige).',
       'Bringing independent governance and cross-sector lateral judgment to complex decisions.',
-      'Building domain leadership benches across product, telecom, FinTech, and industrial IoT.',
+      'Building domain leadership benches across finance, governance and sector expertise.',
     ],
     connectedIds: ['astute', 'rethinkers'],
     connectedLabels: ['Astute Group', 'Rethinkers Advisory LLP'],
@@ -185,14 +166,14 @@ export const ECOSYSTEM_CLUSTERS: ConvergenceNodeMeta[] = [
     summary:
       'Enterprise promoters and corporate groups executing digital modernization, strategic consortiums, SPVs, and M&A or financing transactions.',
     valueProp:
-      'Bridges established enterprise distribution and balance sheets with agile product engineering, consortium formation, and Niraga Capital advisory.',
+      'Bridges established enterprises with startups, consortium formation, and Rethinkers capital advisory.',
     inflectionPoints: [
       'Structuring multi-party corporate consortiums and Special Purpose Vehicles (SPVs).',
-      'Executing M&A, real estate financing, and institutional debt/equity raises via Niraga Capital.',
+      'Advising on M&A and institutional debt/equity raises.',
       'Modernizing legacy workflows across traditional industries and tier-2 growth hubs.',
     ],
-    connectedIds: ['astute', 'rethinkers', 'niraga'],
-    connectedLabels: ['Astute Group', 'Rethinkers Advisory LLP', 'Niraga Capital Pvt. Ltd.'],
+    connectedIds: ['astute', 'rethinkers'],
+    connectedLabels: ['Astute Group', 'Rethinkers Advisory LLP'],
   },
   {
     id: 'ai-tech',
@@ -200,16 +181,15 @@ export const ECOSYSTEM_CLUSTERS: ConvergenceNodeMeta[] = [
     code: 'CL_06',
     label: 'AI & Technology',
     shortLabel: 'AI & Tech',
-    subLabel: 'IOT, MOBILE & AI',
+    subLabel: 'SECTOR SPECIALISTS',
     badge: 'Cluster 06 · 1,060 Nodes',
     nodeCount: 1060,
     summary:
-      'Technical builders and domain architects across applied AI, mobile platforms, telecom VAS, and industrial/power-sector IoT.',
+      'Technical and sector specialists who support commercial and technical diligence on startup and fund mandates.',
     valueProp:
-      'Grounds technology decisions in real production track records—from 16M+ ODP deployments and power-grid IoT to practical applied AI workflows.',
+      'Grounds investment decisions in practical technical review before capital is committed.',
     inflectionPoints: [
       'Integrating pragmatic AI workflows into operations (inspired by “Magic of AI in 6 letters & a GSheet!”).',
-      'Engineering industrial IoT, mobile, and SaaS solutions tailored for unorganized markets.',
       'Technical architecture review and product-market validation for founders and allocators.',
     ],
     connectedIds: ['astute', 'rethinkers'],

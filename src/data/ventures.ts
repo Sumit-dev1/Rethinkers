@@ -1,6 +1,5 @@
 export type VentureCategory =
   | 'Active'
-  | 'Mobile & IoT'
   | 'FinTech & Capital'
   | 'Advisory & Incubation';
 
@@ -31,90 +30,11 @@ export interface MandateArchetype {
 export const VENTURE_FILTER_TABS: ('All' | VentureCategory)[] = [
   'All',
   'Active',
-  'Mobile & IoT',
   'FinTech & Capital',
   'Advisory & Incubation',
 ];
 
 export const VERIFIED_VENTURES: VerifiedVenture[] = [
-  {
-    id: 'astute-systems',
-    name: 'Astute Systems Technology Pvt. Ltd.',
-    timeline: 'Aug 2003 – Present',
-    statusLabel: 'Active',
-    isActive: true,
-    categories: ['Active', 'Mobile & IoT'],
-    sector: 'Mobile VAS & On-Device Portals',
-    summary:
-      'Engineered mobile value-added services and On-Device Portals (ODPs) for 8+ telecom operators, reaching 16M+ registered users across Tata DoCoMo, MTS, and PT Bakrie.',
-    detailedNotes: [
-      'Core founding technology pillar of the Astute Group co-founded by Jay (Kumar) Jain and Vijay Jain.',
-      'Scaled mobile VAS and ODP deployments across 8+ telecommunications carriers in India and Indonesia (including Tata DoCoMo, MTS, and PT Bakrie).',
-      'Verified active MCA directorship record under DIN 00054343.',
-    ],
-    identifier: 'MCA Active Record · DIN 00054343',
-    sourceName: 'ZaubaCorp & Astute Systems',
-    sourceUrl: 'https://astutesystemstech.com/',
-  },
-  {
-    id: 'm-adcall',
-    name: 'M-AdCall Digital Media Pvt. Ltd.',
-    timeline: 'Mar 2012 – Present',
-    statusLabel: 'Active',
-    isActive: true,
-    categories: ['Active', 'Mobile & IoT'],
-    sector: 'Opt-In Pre-Call Video AdTech',
-    summary:
-      'Pre-call and pre-app opt-in HD mobile video advertising and free-talktime rewards platform reaching 7.6M+ users and serving 100M+ HD ads.',
-    detailedNotes: [
-      'Pioneered opt-in pre-call and pre-app HD video advertising coupled with mobile talktime rewards.',
-      'Surpassed 7.6M+ users and 100M+ HD video ad impressions.',
-      'Winner of the IAMAI 2015 Digital Startup of the Year award (reported by The Economic Times).',
-    ],
-    identifier: 'Award: IAMAI 2015 Digital Startup of the Year',
-    sourceName: 'The Economic Times & m-AdCall',
-    sourceUrl:
-      'https://m.economictimes.com/small-biz/startups/m-adcall-wins-digital-startup-of-the-year-award/articleshow/45967322.cms',
-  },
-  {
-    id: 'shark-vision',
-    name: 'Shark Vision Technologies Pvt. Ltd. (formerly M-Apps / Astute Energy)',
-    timeline: '2012 – Present',
-    statusLabel: 'Active',
-    isActive: true,
-    categories: ['Active', 'Mobile & IoT'],
-    sector: 'Power-Sector IoT & App Labs Origin',
-    summary:
-      'Originated in mobile app training and labs (m-apps training, m-appsLab) before pivoting into power-sector IoT for substation data acquisition and transformer monitoring in Madhya Pradesh.',
-    detailedNotes: [
-      'Corporate evolution across M-Apps Education / Tech Lab → Astute Energy → Shark Vision Technologies Pvt. Ltd.',
-      'Pivoted from tier-2 mobile developer training and app labs into critical utility infrastructure telemetry.',
-      'Deployed substation data acquisition and transformer monitoring IoT systems across Madhya Pradesh.',
-    ],
-    identifier: 'CIN: U40100MP2012PTC029433',
-    sourceName: 'ZaubaCorp MCA Filings',
-    sourceUrl:
-      'https://www.zaubacorp.com/SHARK-VISION-TECHNOLOGIES-PRIVATE-LIMITED-U40100MP2012PTC029433',
-  },
-  {
-    id: 'niraga-capital',
-    name: 'Niraga Capital Pvt. Ltd.',
-    timeline: 'Jan 2023 – Present',
-    statusLabel: 'Active',
-    isActive: true,
-    categories: ['Active', 'FinTech & Capital', 'Advisory & Incubation'],
-    sector: 'Corporate Finance & Transaction Advisory',
-    summary:
-      'Corporate finance and transaction advisory firm executing M&A, equity and debt fundraising, real estate financing, and pre-IPO advisory across Indore, Mumbai, and the UAE.',
-    detailedNotes: [
-      'Dedicated corporate finance and M&A arm connected within the three-pillar Rethinkers group structure.',
-      'Provides end-to-end execution for mergers & acquisitions, equity/debt syndication, real estate financing, and pre-IPO readiness.',
-      'Operates offices in Indore (Vikram Tower, Sapna-Sangeeta Road), Mumbai, and the UAE.',
-    ],
-    identifier: 'Offices: Indore · Mumbai · UAE',
-    sourceName: 'Niraga Capitals Pvt. Ltd.',
-    sourceUrl: 'https://niraga.com/about.html',
-  },
   {
     id: 'rethinkers-advisory',
     name: 'Rethinkers Advisory LLP',
@@ -122,17 +42,35 @@ export const VERIFIED_VENTURES: VerifiedVenture[] = [
     statusLabel: 'Active',
     isActive: true,
     categories: ['Active', 'Advisory & Incubation'],
-    sector: 'Venture Studio, Incubation & Family Advisory',
+    sector: 'Startup Fundraising, Fund of Funds & Family Office Advisory',
     summary:
-      'Indore-based startup venture studio, operator of the Madhya Pradesh Government’s Crystal IT Park (SRIJAN) incubation centre, SPV structuring partner, and family-business strategic advisory firm.',
+      'Indore-based consulting and capital advisory firm for startup fundraising, Fund of Funds (FoF) setup and family office setup, and operator of the Madhya Pradesh Government’s Crystal IT Park (SRIJAN) incubation centre.',
     detailedNotes: [
       'Promoted by the Astute Group and led by CEO Jay (Kumar) Jain.',
       'Managed the Madhya Pradesh Government’s Crystal IT Park incubation centre (SRIJAN) in Indore.',
-      'Advises family business houses on next-gen venture building, modernization, SPV structuring, and generational handovers.',
+      'Advises family business houses on family office setup, startup and fund allocation, modernization, governance, and generational handovers.',
     ],
-    identifier: 'Indore HQ · Venture Studio & Advisory',
+    identifier: 'Indore HQ · Consulting & Capital Advisory',
     sourceName: 'eChai Ventures & ChangeForLife',
     sourceUrl: 'https://echai.ventures/grid/indore/rethinkers',
+  },
+  {
+    id: 'ledx',
+    name: 'LedX',
+    timeline: 'Current engagement',
+    statusLabel: 'Active',
+    isActive: true,
+    categories: ['Active', 'Advisory & Incubation'],
+    sector: 'EdTech · Legal Education',
+    summary:
+      'Online legal education platform imparting practical legal courses and certifications across India.',
+    detailedNotes: [
+      'Strategic consulting, fundraising advisory, and Advisory Board leadership.',
+      'Jay Jain is part of the LedX leadership/advisory team.',
+    ],
+    identifier: 'Role: Consulting · Fundraising · Advisory Board',
+    sourceName: 'LedX — Our Team',
+    sourceUrl: 'https://courses.ledx.law/our_team/jay-jain/',
   },
   {
     id: 'social-worth',
@@ -153,30 +91,12 @@ export const VERIFIED_VENTURES: VerifiedVenture[] = [
     sourceUrl: 'https://www.zaubacorp.com/SOCIAL-WORTH-TECH-INDIA-LLP-AAF-2693',
   },
   {
-    id: 'm-design-guru',
-    name: 'm-design guru',
-    timeline: '2010s',
-    statusLabel: 'Brand',
-    isActive: false,
-    categories: ['Mobile & IoT'],
-    sector: 'Mobile UI/UX Design & Digital Content',
-    summary:
-      'Mobile UI/UX design and digital content venture co-founded under the Astute / m-apps operating umbrella.',
-    detailedNotes: [
-      'Focused on mobile interface design systems and digital content services supporting early mobile application ecosystems.',
-      'Documented across official founder profiles under the Astute Group and m-AdCall banner.',
-    ],
-    identifier: 'Group Umbrella: Astute / m-apps',
-    sourceName: 'm-AdCall Founder Profile',
-    sourceUrl: 'https://m-adcall.com/jay-jain-profile/',
-  },
-  {
     id: 'rethink-mobility',
     name: 'Rethink Mobility Pvt. Ltd.',
     timeline: 'Oct 2014',
     statusLabel: 'Historical Entity',
     isActive: false,
-    categories: ['Mobile & IoT', 'Advisory & Incubation'],
+    categories: ['Advisory & Incubation'],
     sector: 'Early Rethinkers Brand Entity (Mumbai)',
     summary:
       'Mumbai-registered corporate entity (₹10L capital) linked to the early Rethinkers brand and mobility initiatives.',
@@ -212,27 +132,36 @@ export const VERIFIED_VENTURES: VerifiedVenture[] = [
 export const NDA_MANDATE_ARCHETYPES: MandateArchetype[] = [
   {
     id: 'mandate-family-nextgen',
-    title: 'Family Business Next-Gen Venture & Handover',
+    title: 'Family Office Setup & Generational Handover',
     sector: 'Industrial & Traditional Family House',
     pillarFocus: 'Rethinkers Advisory LLP · Anekantfication & 3Ps',
     inflectionPoint:
-      'Multi-generational promoter group seeking to launch a technology-led adjacent vertical for next-gen leaders while structuring governance and smooth operational handover.',
-    clustersInvolved: ['Family Offices', 'Operators & Advisors', 'AI & Technology'],
+      'Multi-generational promoter group setting up a structured family office to allocate into startups and funds while modernizing the legacy business and planning the generational handover.',
+    clustersInvolved: ['Family Offices', 'Operators & Advisors', 'Investors & VCs'],
   },
   {
     id: 'mandate-incubation-scale',
-    title: 'Tier-2 Incubation & Venture-Building Cohort',
+    title: 'Incubation & Investor-Readiness Cohort',
     sector: 'Government / Institutional Ecosystem (SRIJAN)',
-    pillarFocus: 'Rethinkers Advisory LLP · Astute Group',
+    pillarFocus: 'Rethinkers Advisory LLP',
     inflectionPoint:
-      'Early-stage technical founders in Central India needing structured product mentorship, engineering talent pairing, and institutional capital readiness.',
+      'Early-stage founders in Central India needing investor readiness, mentoring and structured introductions to VCs, angel networks and institutional investors.',
     clustersInvolved: ['Founders', 'Operators & Advisors', 'Investors & VCs'],
+  },
+  {
+    id: 'mandate-fof-structuring',
+    title: 'Fund of Funds Structuring & LP/GP Strategy',
+    sector: 'Institutional & Family Capital',
+    pillarFocus: 'Rethinkers Advisory LLP',
+    inflectionPoint:
+      'Institutional and family capital looking to reach high-performing early-stage VC funds, micro-VCs and co-investment platforms through a structured Fund of Funds vehicle.',
+    clustersInvolved: ['Family Offices', 'Investors & VCs', 'Operators & Advisors'],
   },
   {
     id: 'mandate-spv-consortium',
     title: 'Corporate Consortium & SPV Capital Structuring',
     sector: 'Cross-Enterprise Infrastructure & Growth',
-    pillarFocus: 'Rethinkers Advisory LLP · Niraga Capital Pvt. Ltd.',
+    pillarFocus: 'Rethinkers Advisory LLP',
     inflectionPoint:
       'Promoter consortium requiring idea valuation, Special Purpose Vehicle (SPV) design, and institutional equity or debt execution across Indore and Mumbai.',
     clustersInvolved: ['Corporates', 'Family Offices', 'Investors & VCs'],
@@ -241,7 +170,7 @@ export const NDA_MANDATE_ARCHETYPES: MandateArchetype[] = [
     id: 'mandate-ma-preipo',
     title: 'M&A & Pre-IPO Capital Advisory',
     sector: 'Mid-Market Growth Enterprise',
-    pillarFocus: 'Niraga Capital Pvt. Ltd.',
+    pillarFocus: 'Rethinkers Advisory LLP',
     inflectionPoint:
       'Profitable scaling company evaluating strategic acquisitions, growth balance-sheet syndication, or pre-IPO readiness with cross-border UAE/Mumbai capital access.',
     clustersInvolved: ['Corporates', 'Investors & VCs', 'Founders'],

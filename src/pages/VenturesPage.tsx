@@ -27,7 +27,7 @@ export function VenturesPage() {
     <>
       <PageMeta
         title="Ventures & Track Record"
-        description="Explore the entities and brands built and advised across Astute Group, Rethinkers Advisory LLP, and Niraga Capital, plus confidential mandate archetypes."
+        description="Explore the firms and engagements behind Rethinkers Advisory LLP, including LedX, plus confidential mandate archetypes."
       />
 
       <Section compact>
@@ -35,7 +35,7 @@ export function VenturesPage() {
           asH1
           eyebrow="Track record"
           title="Ventures and entities across 20+ years."
-          lead="Public bios credit Jay Jain with launching 14 companies and ventures across the Astute Group, Rethinkers Advisory LLP, and Niraga Capital banners. Select any entry for its background and public sources."
+          lead="Public bios credit Jay Jain with launching 14 companies and ventures across the Astute Group and Rethinkers Advisory LLP banners. Select any entry for its background and public sources."
           className="mb-8 lg:mb-10"
         />
 

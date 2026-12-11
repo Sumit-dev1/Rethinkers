@@ -18,7 +18,7 @@ type FilterKey = 'all' | EngagementCategory;
 
 const FILTERS: { key: FilterKey; label: string }[] = [
   { key: 'all', label: 'All' },
-  { key: 'group', label: 'Group Ventures' },
+  { key: 'group', label: 'Leadership roles' },
   { key: 'fundraising', label: 'Fundraising' },
   { key: 'ma', label: 'M&A' },
   { key: 'enterprise', label: 'Enterprise' },
@@ -61,7 +61,7 @@ export function MandatesPage() {
     <>
       <PageMeta
         title="All Mandates & Ventures"
-        description="Every engagement from the Rethinkers track record: ventures built by the group, and fundraising, M&A, consulting and enterprise mandates for founders and family businesses."
+        description="Every engagement from the Rethinkers track record: founding-stage leadership roles, and fundraising, M&A, consulting and enterprise mandates for founders and family businesses."
       />
 
       <section className="bg-canvas pt-14 lg:pt-20" aria-labelledby="mandates-title">
@@ -73,7 +73,7 @@ export function MandatesPage() {
             className="mb-8"
             eyebrow="Track record"
             title="All mandates & ventures"
-            lead="Every engagement from our track record: ventures built by the group, and the fundraising, M&A, consulting and enterprise mandates we have taken on for founders and family businesses."
+            lead="Every engagement from our track record: founding-stage leadership roles, and the fundraising, M&A, consulting and enterprise mandates we have taken on for founders and family businesses."
           />
 
           <div className="flex flex-col gap-4 border-b border-line pb-6 lg:flex-row lg:items-center lg:justify-between">
@@ -104,7 +104,7 @@ export function MandatesPage() {
         <div className="container-x flex flex-col gap-10">
           {groups.length > 0 && (
             <div className="flex flex-col gap-8">
-              <SubHead title="Group ventures" note="Built in-house by the Astute Group, Rethinkers and Niraga" />
+              <SubHead title="Leadership roles" note="Founding-stage roles held by our CEO" />
               <Grid items={groups} />
             </div>
           )}

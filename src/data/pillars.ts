@@ -1,5 +1,5 @@
 export interface GroupPillar {
-  id: 'astute' | 'rethinkers' | 'niraga';
+  id: 'astute' | 'rethinkers';
   numeral: string;
   name: string;
   subtitle: string;
@@ -36,96 +36,81 @@ export const GROUP_PILLARS: GroupPillar[] = [
     id: 'astute',
     numeral: 'PILLAR 01',
     name: 'Astute Group',
-    subtitle: 'Technology & Product Engineering',
+    subtitle: 'Promoter Group',
     statusLabel: 'Active · Est. 2003',
     description:
-      'Foundational technology and product engineering pillar that pioneered mobile value-added services (VAS), On-Device Portals (ODPs) with 16M+ users, opt-in pre-call video advertising (m-AdCall), and power-sector IoT.',
+      'The Indore promoter group behind Rethinkers Advisory LLP, co-founded in 2003 by Jay (Kumar) Jain and Vijay Jain.',
     highlights: [
-      'On-Device Portals (ODPs) across 8+ telcos reaching 16M+ users (Tata DoCoMo, MTS, PT Bakrie)',
-      'M-AdCall pre-call/pre-app video ad engine (7.6M+ users, 100M+ HD ads)',
-      'Power-sector substation data acquisition & transformer monitoring IoT in Madhya Pradesh',
+      'Promoter of Rethinkers Advisory LLP',
+      'Two decades of founder and operating experience in Indore',
+      'Co-founded by Jay (Kumar) Jain and Vijay Jain',
     ],
-    footprint: 'Indore · Telecom & Industrial IoT',
+    footprint: 'Indore · Since 2003',
   },
   {
     id: 'rethinkers',
     numeral: 'PILLAR 02',
     name: 'Rethinkers Advisory LLP',
-    subtitle: 'Venture Studio & Strategic Advisory',
+    subtitle: 'Consulting & Capital Advisory',
     statusLabel: 'Active · Indore HQ',
     description:
-      'Venture-building studio, government startup incubation management (Madhya Pradesh Government’s Crystal IT Park — SRIJAN), family-business consulting, SPV structuring, and founder coaching.',
+      'Consulting and capital advisory for startup fundraising, Fund of Funds (FoF) setup and family office setup, plus government startup incubation management (Madhya Pradesh Government’s Crystal IT Park — SRIJAN).',
     highlights: [
-      'Crystal IT Park (SRIJAN) incubation operations, mentoring & startup scaling',
-      'Next-gen venture launches, modernization & generational handovers for family houses',
-      'Idea valuation, consortium design & Special Purpose Vehicle (SPV) structuring',
+      'Startup fundraising: equity and debt, investor readiness and deal structuring',
+      'Fund of Funds structuring and LP/GP strategy',
+      'Family office setup, allocation, governance and generational handovers',
     ],
     footprint: 'Indore HQ · Central India Startup Hub',
-  },
-  {
-    id: 'niraga',
-    numeral: 'PILLAR 03',
-    name: 'Niraga Capital Pvt. Ltd.',
-    subtitle: 'Corporate Finance & Transaction Advisory',
-    statusLabel: 'Active · Est. Jan 2023',
-    description:
-      'Corporate finance and transaction advisory arm specializing in M&A, equity and debt fundraising, structured real estate financing, and pre-IPO advisory across Indore, Mumbai, and the UAE.',
-    highlights: [
-      'Mergers & acquisitions advisory and corporate restructuring execution',
-      'Institutional equity, debt syndication & structured real estate financing',
-      'Pre-IPO readiness and capital allocation mandates across Indore, Mumbai & UAE',
-    ],
-    footprint: 'Indore (Vikram Tower) · Mumbai · UAE',
   },
 ];
 
 export const PLAYBOOK_ITEMS: PlaybookItem[] = [
   {
     num: '01',
-    title: 'End-to-End Venture Building (Ideation to Exit)',
+    title: 'Startup Fundraising',
     summary:
-      'Pairs experienced founding teams with young engineering talent from tier-2 cities to disrupt unorganized markets across IT, mobile apps, FinTech, IoT, power & energy, digital content, advertising, training, and incubation.',
-    scopeTag: 'IDEATION → PRODUCT → COMMERCIAL SCALE → EXIT',
+      'End-to-end capital raising for seed to growth-stage startups: financial modeling, valuation, pitch & data-room readiness, and curated introductions to VCs, angel networks, and institutional investors.',
+    scopeTag: 'EQUITY · DEBT · INVESTOR READINESS · DEAL STRUCTURING',
     bullets: [
-      'Zero-to-one product and engineering buildout rooted in tier-2 talent economics',
-      'Go-to-market design, commercial partnerships, and unit-economics discipline',
-      'Founder coaching grounded in two decades of operating cycles',
+      'Equity and debt raising from seed to growth stage',
+      'Investor readiness: financial model, valuation, pitch and data room',
+      'Deal structuring and curated VC, angel and institutional outreach',
     ],
   },
   {
     num: '02',
-    title: 'Government & Startup Incubation Management',
+    title: 'Fund of Funds (FoF) Setup & Advisory',
+    summary:
+      'Structuring and strategic advisory for Fund of Funds vehicles—connecting institutional and family capital with high-performing early-stage VC funds, micro-VCs, and co-investment platforms.',
+    scopeTag: 'FOF STRUCTURING · LP/GP STRATEGY · FUND DEPLOYMENT',
+    bullets: [
+      'Fund of Funds structuring',
+      'LP / GP strategy',
+      'Deployment across the VC and angel fund ecosystem',
+    ],
+  },
+  {
+    num: '03',
+    title: 'Family House Setup & Advisory',
+    summary:
+      'Setting up structured Family Offices / Family Houses from the ground up: investment policy design, private-market & startup allocation, legacy business modernization, and generational handovers.',
+    scopeTag: 'FAMILY OFFICE · ALLOCATION · GOVERNANCE · SUCCESSION',
+    bullets: [
+      'Family office setup and investment policy design',
+      'Direct startup and fund allocation',
+      'Legacy business modernization, governance and generational transitions',
+    ],
+  },
+  {
+    num: '04',
+    title: 'Startup Incubation & Mentoring',
     summary:
       'Under the Rethinkers banner (promoted by Astute Group), the team has managed the Madhya Pradesh Government’s Crystal IT Park incubation centre (SRIJAN) in Indore—delivering mentoring, incubation operations, and startup scaling programs.',
     scopeTag: 'CRYSTAL IT PARK (SRIJAN) · INSTITUTIONAL INCUBATION',
     bullets: [
       'Structured incubation operations and cohort governance',
       'Founder mentoring connected to TiE Indore, NITI Aayog, and AIC-Prestige ecosystems',
-      'Bridge from institutional incubation to commercial customer acquisition and capital',
-    ],
-  },
-  {
-    num: '03',
-    title: 'Family Business & Family Office Advisory',
-    summary:
-      'Advises major family business houses on helping next-generation leaders launch new ventures, scaling legacy businesses, aligning family-office investments with emerging technologies, and executing smooth generational handovers.',
-    scopeTag: 'NEXT-GEN VENTURES · MODERNIZATION · SUCCESSION',
-    bullets: [
-      'Equipping next-gen promoters to launch technology-enabled adjacent businesses',
-      'Digital modernization and governance alignment for legacy operating enterprises',
-      'Structuring technology allocations and smooth inter-generational stewardship',
-    ],
-  },
-  {
-    num: '04',
-    title: 'Strategic Structuring, Consortiums & SPVs',
-    summary:
-      'Guides long-term vision framing, idea valuation, corporate consortium formation, and structuring Special Purpose Vehicles (SPVs), with M&A and capital execution supported via sister firm Niraga Capital.',
-    scopeTag: 'SPVS · CONSORTIUMS · M&A VIA NIRAGA CAPITAL',
-    bullets: [
-      'Long-term strategic vision framing and intellectual property / idea valuation',
-      'Multi-stakeholder corporate consortiums and Special Purpose Vehicle architecture',
-      'Seamless M&A, debt/equity fundraising, and pre-IPO execution with Niraga Capital',
+      'Bridge from incubation to investor readiness and capital',
     ],
   },
 ];
@@ -142,21 +127,21 @@ export const ENGAGEMENT_STAGES: EngagementStage[] = [
     num: '02',
     title: 'Map',
     description:
-      'Evaluate pathways through Anekantfication and map required product, talent, SPV, or capital nodes across the group.',
+      'Evaluate pathways through Anekantfication and map the capital, structure, and investor relationships the mandate needs.',
     deliverable: 'Multifold Strategy & Node Map',
   },
   {
     num: '03',
     title: 'Connect',
     description:
-      'Assemble vetted operators, engineering teams, institutional investors, and transaction advisors into one aligned room.',
+      'Assemble vetted VCs, angel networks, fund managers, family offices, and transaction advisors into one aligned room.',
     deliverable: 'Curated Counterparty Room',
   },
   {
     num: '04',
     title: 'Execute',
     description:
-      'Ongoing venture governance, incubation support, or transaction execution alongside Astute Group and Niraga Capital.',
+      'Fundraising, fund setup, or family office execution, led by Rethinkers Advisory LLP.',
     deliverable: 'Milestone & Capital Delivery',
   },
 ];
@@ -167,7 +152,7 @@ export const THREE_PS: PhilosophyPillar[] = [
     tag: 'ENTERPRISE & CAPITAL',
     title: 'Professional',
     description:
-      'Sound unit economics, disciplined corporate governance, durable technology architecture, and institutional readiness across cycles.',
+      'Sound unit economics, disciplined corporate governance, sound capital structure, and institutional readiness across cycles.',
   },
   {
     num: '02',

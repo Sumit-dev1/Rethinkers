@@ -10,7 +10,7 @@ import { SITE_CONFIG } from '../data/siteConfig';
 
 const ESSAY_FILTERS: ('All' | EditorialEssay['category'])[] = [
   'All',
-  'Venture Building',
+  'Capital Advisory',
   'Anekantfication',
   'Family Business & Capital',
 ];
@@ -138,15 +138,15 @@ export function InsightsPage() {
     <>
       <PageMeta
         title="Insights, Essays & Press Kit"
-        description="Read Rethinkers Advisory LLP essays on venture building, Anekantfication, and family business transitions alongside press coverage and official brand boilerplate."
+        description="Read Rethinkers Advisory LLP essays on startup fundraising, Anekantfication, and family office advisory alongside press coverage and official brand boilerplate."
       />
 
       <Section compact>
         <SectionHeader
           asH1
           eyebrow="Insights"
-          title="Notes on venture building, Anekantfication and capital stewardship."
-          lead="Perspectives shaped by two decades of operating in Central India, building across tier-2 engineering ecosystems, and advising promoter families."
+          title="Notes on capital advisory, Anekantfication and family stewardship."
+          lead="Perspectives shaped by two decades of operating in Central India, advising founders on fundraising, and advising promoter families."
           className="mb-8 lg:mb-10"
         />
 

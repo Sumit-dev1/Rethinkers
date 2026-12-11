@@ -12,19 +12,19 @@ export type InquiryFocus =
   | 'Investor / LP Inquiry';
 
 /** Tracks offered on the Start a Conversation form (Figma TrackPill). */
-export type InquiryTrack = 'Venture Studio' | 'Strategic & Capital Advisory' | 'Tech & AI Execution';
+export type InquiryTrack = 'Startup Fundraising' | 'Fund of Funds (FoF) Setup' | 'Family House Setup & Advisory';
 
 export const INQUIRY_TRACKS: InquiryTrack[] = [
-  'Venture Studio',
-  'Strategic & Capital Advisory',
-  'Tech & AI Execution',
+  'Startup Fundraising',
+  'Fund of Funds (FoF) Setup',
+  'Family House Setup & Advisory',
 ];
 
 /** Each track maps onto the existing focus values, so API and Supabase payloads keep their shape. */
 export const TRACK_TO_FOCUS: Record<InquiryTrack, InquiryFocus> = {
-  'Venture Studio': 'Venture Studio / Strategy',
-  'Strategic & Capital Advisory': 'Capital Raising',
-  'Tech & AI Execution': 'Product Engineering',
+  'Startup Fundraising': 'Capital Raising',
+  'Fund of Funds (FoF) Setup': 'Investor / LP Inquiry',
+  'Family House Setup & Advisory': 'Venture Studio / Strategy',
 };
 
 export interface InquiryPayload {

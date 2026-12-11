@@ -2,7 +2,6 @@
 export const NAV_LINKS = [
   { label: 'Ventures', to: '/ventures' },
   { label: 'Advisory', to: '/advisory' },
-  { label: 'Capital', to: '/firm#pillar-niraga' },
   { label: 'Ecosystem', to: '/ecosystem' },
   { label: 'Insights', to: '/insights' },
   { label: 'About', to: '/firm' },
@@ -15,7 +14,7 @@ export function isNavActive(to: string, pathname: string, hash: string) {
   const [path, anchor] = to.split('#');
   if (anchor) return pathname === path && hash === `#${anchor}`;
   if (path === '/firm') {
-    const onFirm = pathname === '/firm' && hash !== '#pillar-niraga' && hash !== '#pillar-astute';
+    const onFirm = pathname === '/firm' && hash !== '#pillar-astute';
     return onFirm || pathname === '/leadership';
   }
   return pathname === path || pathname.startsWith(`${path}/`);

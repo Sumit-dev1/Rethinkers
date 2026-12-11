@@ -10,15 +10,14 @@ export const SITE_CONFIG = {
   sutraDevanagari: '“वस्तु का स्वरूप ही अनेकांतमय है”',
   sutraTranslation: 'The very nature of reality is multifold — root principle of Anekanta',
   headquarters: 'Indore, Madhya Pradesh, India',
-  niragaIndoreOffice: 'Vikram Tower, Sapna-Sangeeta Road, Indore',
   footprint: 'Indore · Mumbai · UAE',
   mcaDin: '00054343',
   heroHeadline: 'Some Problems Need More Than Advice.',
   heroHeadlineAccent: 'They Need the Right People.',
   heroLead:
-    'A venture studio and strategic advisory firm in Indore. We build technology-led startups from ideation to exit, and advise family business houses on modernization, capital, and generational transitions.',
+    'A consulting and capital advisory firm for startup founders, fund managers and family business houses: startup fundraising, Fund of Funds setup and family office advisory.',
   boilerplate:
-    'Rethinkers Advisory LLP is an Indore-based startup venture studio, incubation operator, and strategic management advisory firm promoted by the Astute Group and led by CEO Jay (Kumar) Jain. Operating alongside sister corporate finance firm Niraga Capital Pvt. Ltd. across Indore, Mumbai, and the UAE, the group connects founders, institutional capital, family offices, operators, and enterprises across 5,200+ core cluster nodes and 6,000+ network relationships.',
+    'Rethinkers Advisory LLP is an Indore-based consulting and capital advisory firm specialising in startup fundraising, Fund of Funds (FoF) setup and advisory, and family office setup. It is promoted by the Astute Group and led by CEO Jay (Kumar) Jain. Operating across Indore, Mumbai, and the UAE, the firm connects founders, institutional capital, family offices, operators, and enterprises across 5,200+ core cluster nodes and 6,000+ network relationships.',
 } as const;
 
 /**
@@ -33,8 +32,8 @@ export const CONTACT_EMAIL: string | undefined =
  * already states; swap for verified figures when they are available.
  */
 export const CAPABILITY_STRIP: CapabilityItem[] = [
-  { label: 'Stages', value: 'Ideation to Exit' },
+  { label: 'Stages', value: 'Seed to Growth' },
   { label: 'Mandates', value: 'Equity, Debt & SPV Structuring' },
-  { label: 'Execution', value: 'Product & AI Engineering' },
-  { label: 'Model', value: 'Integrated Advisory + Build' },
+  { label: 'Funds', value: 'Fund of Funds & LP/GP Strategy' },
+  { label: 'Families', value: 'Family Office Setup & Governance' },
 ];

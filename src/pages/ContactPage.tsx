@@ -23,28 +23,30 @@ import {
 const NEXT_STEPS = [
   { year: '01', title: 'The partners read your note', detail: 'It is routed to the team for the track you choose.' },
   { year: '02', title: 'A first conversation', detail: 'A call to understand the problem, not to pitch you.' },
-  { year: '03', title: 'The right people in the room', detail: 'Operators, capital or engineers, depending on what the mandate needs.' },
+  { year: '03', title: 'The right people in the room', detail: 'Capital, fund or family-office specialists, depending on what the mandate needs.' },
 ];
 
 const OFFICES = [
   { name: 'Indore · HQ', detail: 'Madhya Pradesh, India' },
   { name: 'Mumbai', detail: 'Maharashtra, India' },
-  { name: 'UAE', detail: 'Niraga Capital office' },
+  { name: 'UAE', detail: 'UAE Office' },
 ];
 
-/** ?track= deep links, e.g. /contact?track=tech */
+/** ?track= deep links, e.g. /contact?track=fof. Old links (studio, advisory, capital) still resolve. */
 const TRACK_PARAM: Record<string, InquiryTrack> = {
-  studio: 'Venture Studio',
-  advisory: 'Strategic & Capital Advisory',
-  capital: 'Strategic & Capital Advisory',
-  tech: 'Tech & AI Execution',
+  fundraising: 'Startup Fundraising',
+  capital: 'Startup Fundraising',
+  fof: 'Fund of Funds (FoF) Setup',
+  family: 'Family House Setup & Advisory',
+  advisory: 'Family House Setup & Advisory',
+  studio: 'Startup Fundraising',
 };
 
 /** Figma Screen/StartConversation. Submission still goes through submitExecutiveInquiry. */
 export function ContactPage() {
   const [searchParams] = useSearchParams();
   const [role, setRole] = useState<InquiryRole>('Family Business / Promoter');
-  const [track, setTrack] = useState<InquiryTrack>('Venture Studio');
+  const [track, setTrack] = useState<InquiryTrack>('Startup Fundraising');
   const [fullName, setFullName] = useState('');
   const [workEmail, setWorkEmail] = useState('');
   const [organization, setOrganization] = useState('');
@@ -145,7 +147,7 @@ export function ContactPage() {
     <>
       <PageMeta
         title="Start a Conversation"
-        description="Start a conversation with Rethinkers Advisory LLP about venture building, strategic and capital advisory, or tech and AI execution. Offices in Indore, Mumbai and the UAE."
+        description="Start a conversation with Rethinkers Advisory LLP about startup fundraising, Fund of Funds setup, or family office setup and advisory. Offices in Indore, Mumbai and the UAE."
       />
 
       <section className="bg-subtle py-14 lg:py-24">
@@ -153,13 +155,13 @@ export function ContactPage() {
           {/* Intro */}
           <div className="flex flex-col gap-10">
             <div className="flex flex-col gap-4">
-              <Badge tone="brand" className="self-start whitespace-normal">
-                For founders &amp; family business promoters
+              <Badge tone="brand" className="self-start !whitespace-normal">
+                For founders, fund managers &amp; family houses
               </Badge>
               <h1 className="text-m-display text-heading lg:text-h1">Tell us where you are. We&rsquo;ll bring the right people.</h1>
               <p className="text-m-body-lg text-body lg:text-body-lg">
-                Whether you are raising your next round, planning an acquisition or preparing the next generation to
-                lead, start with a short note. It goes straight to the partners.
+                Whether you are raising your next round, structuring a Fund of Funds or setting up a family office, start
+                with a short note. It goes straight to the partners.
               </p>
             </div>
 

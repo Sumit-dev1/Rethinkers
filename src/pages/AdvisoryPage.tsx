@@ -4,7 +4,7 @@ import { PageMeta } from '../components/layout/PageMeta';
 import { SectionHeader } from '../components/shared/SectionHeader';
 import { Section } from '../components/ui/Section';
 import { textLinkClasses } from '../components/ui/buttonStyles';
-import { BUILDER_MANDATES, FAMILY_OFFICE_MANDATES } from '../data/mandates';
+import { BUILDER_MANDATES, FAMILY_OFFICE_MANDATES, FOF_MANDATES } from '../data/mandates';
 import { ENGAGEMENT_STAGES, PLAYBOOK_ITEMS } from '../data/pillars';
 
 export function AdvisoryPage() {
@@ -12,15 +12,15 @@ export function AdvisoryPage() {
     <>
       <PageMeta
         title="Advisory Playbook & Engagement Process"
-        description="Explore Rethinkers Advisory LLP’s four-pillar playbook across venture building, Crystal IT Park (SRIJAN) incubation, family-business advisory, SPV structuring, and Niraga Capital transactions."
+        description="Explore Rethinkers Advisory LLP’s playbook across startup fundraising, Fund of Funds (FoF) setup, family office setup and advisory, and Crystal IT Park (SRIJAN) incubation."
       />
 
       <Section compact>
         <SectionHeader
           asH1
           eyebrow="Advisory playbook"
-          title="From venture creation to family-business continuity and M&A."
-          lead="Rethinkers operates where product engineering, incubation discipline, and corporate finance intersect—turning complex mandates into structured execution."
+          title="Startup fundraising, Fund of Funds and family office advisory."
+          lead="Rethinkers works with startup founders, fund managers, and family business houses—turning complex capital mandates into structured execution."
           className="mb-0"
         />
       </Section>
@@ -85,22 +85,29 @@ export function AdvisoryPage() {
       <Section>
         <SectionHeader
           eyebrow="Engagement tracks"
-          title="Tailored for founders and for promoter houses."
+          title="Tailored for founders, fund managers and family houses."
         />
-        <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
+        <div className="grid grid-cols-1 gap-6 md:grid-cols-2 xl:grid-cols-3">
           {[
             {
               tag: 'For founders & growth ventures',
-              title: 'Venture studio, engineering & capital readiness',
+              title: 'Startup fundraising & investor readiness',
               items: BUILDER_MANDATES,
-              to: '/contact?role=Founder#inquiry-form',
+              to: '/contact?role=Founder&track=fundraising#inquiry-form',
               cta: 'Discuss a founder mandate',
             },
             {
+              tag: 'For fund managers & LPs',
+              title: 'Fund of Funds setup & LP/GP strategy',
+              items: FOF_MANDATES,
+              to: '/contact?role=Investor%20%2F%20Family%20Office&track=fof#inquiry-form',
+              cta: 'Discuss a fund mandate',
+            },
+            {
               tag: 'For family businesses & capital allocators',
-              title: 'Modernization, next-gen ventures & succession',
+              title: 'Family office setup, allocation & succession',
               items: FAMILY_OFFICE_MANDATES,
-              to: '/contact?role=Family%20Business%20%2F%20Promoter#inquiry-form',
+              to: '/contact?role=Family%20Business%20%2F%20Promoter&track=family#inquiry-form',
               cta: 'Discuss a family business mandate',
             },
           ].map((track) => (

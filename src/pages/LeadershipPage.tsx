@@ -11,7 +11,7 @@ export function LeadershipPage() {
     <>
       <PageMeta
         title="Leadership & Institutional Ecosystem"
-        description="Executive profile of Jay (Kumar) Jain (CEO, Rethinkers Advisory LLP; Co-Founder, Astute Group with Vijay Jain), institutional boards at TiE Indore, NITI Aayog, AIC-Prestige, PIBM, and Viha Tech."
+        description="Executive profile of Jay (Kumar) Jain (CEO, Rethinkers Advisory LLP; Co-Founder, Astute Group with Vijay Jain), institutional boards at TiE Indore, NITI Aayog, AIC-Prestige, PIBM, and LedX."
       />
 
       <Section compact>
@@ -78,7 +78,7 @@ export function LeadershipPage() {
             className="mb-0"
             eyebrow="Operator & advisory bench"
             title="Four practitioner archetypes behind every mandate."
-            lead="Rethinkers brings together seasoned promoters, tier-2 technical builders, corporate finance professionals, and ecosystem mentors."
+            lead="Rethinkers brings together seasoned promoters, an investor and fund network, corporate finance professionals, and ecosystem mentors."
           />
           <Link to="/contact#inquiry-form" className={buttonClasses('primary', 'light', 'self-start')}>
             <span>Connect with leadership</span>

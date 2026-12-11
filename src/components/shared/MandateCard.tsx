@@ -1,3 +1,4 @@
+import { ArrowUpRight } from 'lucide-react';
 import { Badge, type BadgeTone } from '../ui/Badge';
 import type { Engagement, EngagementType, FeaturedCase } from '../../data/engagements';
 
@@ -8,6 +9,21 @@ const ENGAGEMENT_TONE: Record<EngagementType, BadgeTone> = {
   'M&A': 'mint',
   Consulting: 'neutral',
 };
+
+function SiteLink({ url, name }: { url: string; name: string }) {
+  return (
+    <a
+      href={url}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="inline-flex items-center gap-1 self-start text-label-sm font-semibold text-brand underline-offset-2 hover:underline"
+    >
+      Visit {name}
+      <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+      <span className="sr-only">(opens in a new tab)</span>
+    </a>
+  );
+}
 
 function RoleBlock({ role, large = false }: { role: string; large?: boolean }) {
   return (
@@ -21,9 +37,16 @@ function RoleBlock({ role, large = false }: { role: string; large?: boolean }) {
 /** Figma Component/CaseCard/Mandate. */
 export function MandateCard({ item, className = '' }: { item: Engagement; className?: string }) {
   return (
-    <article className={`flex flex-col gap-4 rounded-lg border border-line bg-canvas p-6 ${className}`}>
+    <article
+      className={`flex flex-col gap-4 rounded-lg bg-canvas p-6 ${
+        item.featured ? 'border-[1.5px] border-brand shadow-raised' : 'border border-line'
+      } ${className}`}
+    >
       <div className="flex flex-wrap gap-2">
-        <Badge tone={ENGAGEMENT_TONE[item.engagement]}>{item.engagement}</Badge>
+        {item.featured && <Badge tone="brand">Featured</Badge>}
+        <Badge tone={ENGAGEMENT_TONE[item.engagement]} className="!whitespace-normal">
+          {item.label ?? item.engagement}
+        </Badge>
         <Badge tone="neutral" dot={false}>
           {item.sector}
         </Badge>
@@ -34,17 +57,18 @@ export function MandateCard({ item, className = '' }: { item: Engagement; classN
       </div>
       <div className="h-px bg-line" aria-hidden="true" />
       <RoleBlock role={item.role} />
+      {item.url && <SiteLink url={item.url} name={item.name} />}
     </article>
   );
 }
 
-/** Figma Component/CaseCard/Featured — group track record card with an Outcome panel. */
+/** Figma Component/CaseCard/Featured — featured engagement card with an Outcome panel. */
 export function FeaturedCaseCard({ item }: { item: FeaturedCase }) {
   return (
     <article className="flex flex-col gap-6 rounded-xl border border-line bg-canvas p-6 shadow-card lg:p-8">
       <div className="flex flex-wrap gap-2">
         <Badge tone="brand">{item.sectorBadge}</Badge>
-        <Badge tone="neutral">{item.periodBadge}</Badge>
+        <Badge tone="neutral" className="!whitespace-normal">{item.periodBadge}</Badge>
       </div>
       <div className="flex flex-col gap-2">
         <h4 className="text-m-h3 text-heading lg:text-h3">{item.name}</h4>
@@ -57,6 +81,7 @@ export function FeaturedCaseCard({ item }: { item: FeaturedCase }) {
       </div>
       <div className="h-px bg-line" aria-hidden="true" />
       <RoleBlock role={item.role} large />
+      {item.url && <SiteLink url={item.url} name={item.name} />}
     </article>
   );
 }

@@ -15,9 +15,8 @@ interface NodeBox {
 }
 
 const PILLAR_BOXES: NodeBox[] = [
-  { id: 'astute', x: 12, y: 20, w: 136, h: 46, cx: 80 },
-  { id: 'rethinkers', x: 162, y: 20, w: 136, h: 46, cx: 230 },
-  { id: 'niraga', x: 312, y: 20, w: 136, h: 46, cx: 380 },
+  { id: 'astute', x: 87, y: 20, w: 136, h: 46, cx: 155 },
+  { id: 'rethinkers', x: 237, y: 20, w: 136, h: 46, cx: 305 },
 ];
 
 const NETWORK_BOXES: NodeBox[] = [
@@ -30,9 +29,8 @@ const NETWORK_BOXES: NodeBox[] = [
 ];
 
 const PILLAR_PATHS: Record<string, string> = {
-  astute: 'M 80 66 C 80 96, 206 90, 218 117',
-  rethinkers: 'M 230 66 L 230 115',
-  niraga: 'M 380 66 C 380 96, 254 90, 242 117',
+  astute: 'M 155 66 C 155 96, 214 90, 222 117',
+  rethinkers: 'M 305 66 C 305 96, 246 90, 238 117',
 };
 
 const NETWORK_PATHS: Record<string, string> = {
@@ -142,7 +140,7 @@ export function ConvergenceOrbit({ selectedId, onSelectNode }: ConvergenceOrbitP
         aria-label="Diagram of 3 group pillars connecting to 6 ecosystem networks. Select a node to inspect it."
       >
         <text x="14" y="12" style={caption}>
-          3 GROUP PILLARS
+          2 GROUP PILLARS
         </text>
 
         {Object.entries(PILLAR_PATHS).map(([id, d]) => renderPath(id, d, true))}

@@ -13,13 +13,13 @@ const OPERATING_PRINCIPLES = [
     num: '01',
     title: 'Think Rationally',
     description:
-      'Every venture, family-office allocation, and corporate transition starts from first-principles unit economics, capital structure, and verifiable market realities.',
+      'Every fundraise, fund structure, and family-office allocation starts from first-principles unit economics, capital structure, and verifiable market realities.',
   },
   {
     num: '02',
     title: 'Rethink Laterally',
     description:
-      'Borrow proven operating patterns across industries—turning tier-2 engineering discipline, telecom distribution, or utility telemetry into durable category advantages.',
+      'Borrow proven patterns across industries and capital markets—so a founder’s round, a Fund of Funds, or a family office is structured on what already works.',
   },
   {
     num: '03',
@@ -29,9 +29,9 @@ const OPERATING_PRINCIPLES = [
   },
   {
     num: '04',
-    title: 'Pair Experience with Tier-2 Talent',
+    title: 'Connect the Right Capital',
     description:
-      'Match seasoned founding leadership with driven engineering talent from Central India to disrupt unorganized sectors with grounded execution discipline.',
+      'Bring founders, fund managers, and family business houses together with the VCs, angel networks, and institutional investors that fit their stage.',
   },
 ];
 
@@ -47,7 +47,7 @@ export function FirmPage() {
     <>
       <PageMeta
         title="Firm, Philosophy & Three Group Pillars"
-        description="Learn about Rethinkers Advisory LLP’s institutional architecture, Astute Group and Niraga Capital pillars, Anekantfication decision framework, and The 3Ps."
+        description="Learn about Rethinkers Advisory LLP, a consulting and capital advisory firm promoted by the Astute Group, the Anekantfication decision framework, and The 3Ps."
       />
 
       <Section compact>
@@ -55,7 +55,7 @@ export function FirmPage() {
           asH1
           eyebrow="About the firm · Indore"
           title="Built to solve problems that need more than advice."
-          lead="Rethinkers Advisory LLP is an Indore-based startup venture studio, incubation operator, and strategic management advisory firm promoted by the Astute Group and led by CEO Jay (Kumar) Jain."
+          lead="Rethinkers Advisory LLP is an Indore-based consulting and capital advisory firm for startup fundraising, Fund of Funds (FoF) setup, and family office setup, promoted by the Astute Group and led by CEO Jay (Kumar) Jain."
         />
 
         <ol className="grid grid-cols-1 gap-x-12 gap-y-0 border-t border-line md:grid-cols-2">
@@ -113,12 +113,12 @@ export function FirmPage() {
       {/* Pillars */}
       <Section background="sand" id="pillars">
         <SectionHeader
-          eyebrow="Three-pillar group structure"
-          title="Astute Group, Rethinkers Advisory LLP & Niraga Capital"
-          lead="Operating together across Central India, Mumbai, and the UAE so founders and family promoters move seamlessly from engineering to corporate finance."
+          eyebrow="Group structure"
+          title="Astute Group & Rethinkers Advisory LLP"
+          lead="Promoted by the Astute Group and operating across Central India, Mumbai, and the UAE so founders, fund managers, and family promoters move seamlessly from advice to capital execution."
         />
 
-        <div className="grid grid-cols-1 gap-10 lg:grid-cols-3 lg:gap-8">
+        <div className="grid grid-cols-1 gap-10 lg:grid-cols-2 lg:gap-8">
           {GROUP_PILLARS.map((pillar) => (
             <article
               key={pillar.id}

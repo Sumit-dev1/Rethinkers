@@ -18,20 +18,35 @@ export interface Engagement {
   role: string;
   /** Filter tabs this engagement appears under (besides "All"). */
   categories: EngagementCategory[];
+  /** Badge text when the engagement spans several services (defaults to `engagement`). */
+  label?: string;
+  /** Public website, shown as a link on the card. */
+  url?: string;
+  /** Highlighted card (first on /mandates). */
+  featured?: boolean;
 }
 
 const GROWTH = 'Growth capital structuring & investor outreach';
 
 export const GROUP_VENTURES: Engagement[] = [
-  { name: 'Astute Systems Technology', engagement: 'Group venture', sector: 'Mobile & telecom', summary: 'Mobile VAS and On-Device Portals for 8+ telcos, reaching 16M+ registered users.', role: 'Founded and built by the group · 2003 – present', categories: ['group'] },
-  { name: 'M-AdCall Digital Media', engagement: 'Group venture', sector: 'Ad-tech', summary: 'Pre-call video ads with 7.6M+ users. IAMAI Startup of the Year 2015.', role: 'Co-founded under the Astute umbrella · 2012 – present', categories: ['group'] },
-  { name: 'Shark Vision Technologies', engagement: 'Group venture', sector: 'Energy IoT', summary: 'Began as m-apps training labs, then pivoted to substation and transformer monitoring in MP.', role: 'Founded by the group · 2012 – present', categories: ['group'] },
-  { name: 'm-design guru', engagement: 'Group venture', sector: 'Design', summary: 'Mobile UI/UX design and digital content venture.', role: 'Co-founded under the Astute umbrella', categories: ['group'] },
-  { name: 'Social Worth Technologies', engagement: 'Group venture', sector: 'Fintech', summary: 'Consumer lending platform (EarlySalary / Fibe).', role: 'Founding-stage leadership role · 2015 – 2017', categories: ['group'] },
-  { name: 'Niraga Capital', engagement: 'Group venture', sector: 'Capital advisory', summary: 'M&A, equity and debt fundraising, real estate financing and pre-IPO advisory.', role: 'Sister firm · Indore, Mumbai, UAE · 2023 – present', categories: ['group'] },
+  { name: 'Social Worth Technologies', engagement: 'Group venture', label: 'Leadership role', sector: 'Fintech', summary: 'Consumer lending platform (EarlySalary / Fibe).', role: 'Founding-stage leadership role · 2015 – 2017', categories: ['group'] },
 ];
 
+/** Featured engagement, shown first on /mandates and on the home page. */
+export const LEDX: Engagement = {
+  name: 'LedX',
+  engagement: 'Fundraising',
+  label: 'Consulting · Fundraising · Advisory Board',
+  sector: 'EdTech · Legal Education',
+  summary: 'Online legal education platform imparting practical legal courses and certifications across India.',
+  role: 'Strategic consulting, fundraising advisory, and Advisory Board leadership (with Jay Jain on the LedX leadership/advisory team).',
+  categories: ['fundraising'],
+  url: 'https://courses.ledx.law/',
+  featured: true,
+};
+
 export const MANDATES: Engagement[] = [
+  LEDX,
   { name: 'MobiKwik', engagement: 'Enterprise', sector: 'Fintech · Payments', summary: 'Digital payments, UPI and financial services platform.', role: 'Enterprise strategic advisory & partnership execution', categories: ['enterprise'] },
   { name: 'Kasliwal Projects / Kasliwal Group', engagement: 'Enterprise', sector: 'Manufacturing', summary: 'Cookware and homeware manufacturing house.', role: 'Fundraising, Consulting & startup acquisitions', categories: ['enterprise'] },
   { name: 'The SAGE Group', engagement: 'Enterprise', sector: 'Conglomerate', summary: 'Education, healthcare, real estate and infrastructure group.', role: 'Fundraising & Consulting', categories: ['enterprise'] },
@@ -101,11 +116,11 @@ export interface FeaturedCase {
   outcomeValue: string;
   outcomeCaption: string;
   role: string;
+  url?: string;
 }
 
-/** Home "Group track record" cards. Outcomes are reach/scope facts, not money raised. */
+/** Home "Featured engagements" cards. Outcomes are scope/role wording only — never money figures. */
 export const FEATURED_CASES: FeaturedCase[] = [
-  { name: 'Astute Systems', sectorBadge: 'Mobile & telecom', periodBadge: '2003 – present', summary: 'Mobile VAS and On-Device Portals for Tata DoCoMo, MTS and PT Bakrie.', outcomeValue: '16M+', outcomeCaption: 'registered users across 8+ telecom operators', role: 'Founded and built by the group' },
-  { name: 'M-AdCall Digital Media', sectorBadge: 'Ad-tech', periodBadge: '2012 – present', summary: 'Opt-in pre-call video ads that rewarded mobile users with free talktime.', outcomeValue: '7.6M+', outcomeCaption: 'users and 100M+ HD ads · IAMAI Startup of the Year 2015', role: 'Co-founded under the Astute umbrella' },
-  { name: 'Crystal IT Park (SRIJAN)', sectorBadge: 'Incubation', periodBadge: 'Indore', summary: 'Startup incubation centre of the Madhya Pradesh Government.', outcomeValue: 'MP Govt.', outcomeCaption: 'incubation centre at Crystal IT Park, run by our team', role: 'Incubation operations, mentoring and scaling programs' },
+  { name: 'LedX', sectorBadge: 'EdTech · Legal Education', periodBadge: 'Consulting · Fundraising · Advisory Board', summary: LEDX.summary, outcomeValue: 'Advisory Board', outcomeCaption: 'Jay Jain sits on the LedX leadership & advisory team', role: 'Strategic consulting, fundraising advisory & Advisory Board leadership', url: LEDX.url },
+  { name: 'Crystal IT Park (SRIJAN)', sectorBadge: 'Incubation', periodBadge: 'Indore', summary: 'Startup incubation centre of the Madhya Pradesh Government.', outcomeValue: 'MP Govt.', outcomeCaption: 'incubation centre at Crystal IT Park, run by our team', role: 'Incubation operations, mentoring and investor-readiness programs' },
 ];
