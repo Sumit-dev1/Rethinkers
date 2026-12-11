@@ -1,0 +1,60 @@
+# =============================================================================
+# Rethinkers Advisory LLP — React + TypeScript + Vite + Tailwind, npm, Vercel
+# =============================================================================
+
+# --- Dependencies ------------------------------------------------------------
+node_modules/
+
+# --- Build output ------------------------------------------------------------
+# Vercel builds from source; the compiled bundle never belongs in git
+dist/
+dist-ssr/
+# Incremental build caches written by `tsc -b`
+*.tsbuildinfo
+# Temp files Vite leaves behind if it crashes while bundling the config
+vite.config.*.timestamp-*
+
+# --- Environment / secrets ---------------------------------------------------
+# VITE_SUPABASE_*, VITE_INQUIRY_API_URL, VITE_CONTACT_EMAIL live here.
+# Note: VITE_* values are inlined into the public JS bundle at build time,
+# so never put true secrets (service-role keys etc.) in them.
+.env
+.env.*
+# Vite's convention for machine-local overrides (e.g. .env.local, *.local.ts)
+*.local
+# ...but keep the template so others know which variables to set
+!.env.example
+
+# --- Deployment --------------------------------------------------------------
+# Created by `vercel link` / `vercel dev`; holds project + org IDs and pulled env
+.vercel/
+
+# --- Logs & debug ------------------------------------------------------------
+logs/
+*.log
+npm-debug.log*
+
+# --- Caches ------------------------------------------------------------------
+.cache/
+.eslintcache
+.stylelintcache
+
+# --- Editors / IDEs ----------------------------------------------------------
+# Personal VS Code state is ignored; shared recommendations are kept
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# --- OS files ----------------------------------------------------------------
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+# macOS (for collaborators)
+.DS_Store
+._*

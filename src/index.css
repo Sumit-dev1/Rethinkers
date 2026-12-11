@@ -1,0 +1,167 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Design tokens from the Figma Style Guide (Handoff v3), as space-separated RGB
+ * channels so Tailwind alpha modifiers work.
+ */
+:root {
+  /* Surfaces */
+  --canvas: 255 255 255; /* #FFFFFF bg/canvas */
+  --subtle: 245 246 251; /* #F5F6FB bg/subtle */
+  --inverse: 14 26 79; /* #0E1A4F bg/inverse */
+
+  /* Text */
+  --fg: 14 23 38; /* #0E1726 text/primary */
+  --fg-soft: 61 71 87; /* #3D4757 text/secondary */
+  --fg-mute: 91 100 117; /* #5B6475 text/muted */
+
+  /* Cobalt */
+  --brand: 43 59 232; /* #2B3BE8 */
+  --brand-hover: 31 43 194; /* #1F2BC2 */
+  --brand-subtle: 238 240 254; /* #EEF0FE */
+  --brand-border: 220 224 253; /* #DCE0FD */
+
+  /* Accents — small use only, always with dark text */
+  --saffron: 255 138 31; /* #FF8A1F */
+  --saffron-subtle: 255 227 199; /* #FFE3C7 */
+  --saffron-text: 180 83 10; /* #B4530A */
+  --mint: 30 214 160; /* #1ED6A0 */
+  --mint-subtle: 221 247 238; /* #DDF7EE */
+  --mint-text: 11 122 92; /* #0B7A5C */
+
+  /* Borders */
+  --line: 221 225 236; /* #DDE1EC border/default */
+  --line-strong: 197 203 219;
+
+  /* Legacy aliases → new palette */
+  --paper: var(--canvas);
+  --sand: var(--subtle);
+  --card: var(--canvas);
+  --ink: var(--inverse); /* dark sections become navy */
+  --ink-raised: 27 41 104;
+  --ink-hover: 36 52 122;
+  --ink-line: 47 62 128;
+  --onink: 255 255 255;
+  --onink-soft: 220 224 253;
+  --onink-mute: 175 183 220;
+  --accent: var(--brand);
+  --gold: var(--mint); /* accent on navy only */
+  --gold-hover: 94 226 186;
+  --danger: 185 28 28;
+  --ok: var(--mint-text);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: rgb(var(--canvas));
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    background-color: rgb(var(--canvas));
+    color: rgb(var(--fg-soft));
+    font-size: 16px;
+    line-height: 26px;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    color: rgb(var(--fg));
+    letter-spacing: -0.015em;
+    font-weight: 700;
+  }
+
+  blockquote {
+    margin: 0;
+  }
+
+  ::selection {
+    background-color: rgb(var(--brand) / 0.18);
+    color: rgb(var(--fg));
+  }
+
+  :focus-visible {
+    outline: 2px solid rgb(var(--brand));
+    outline-offset: 3px;
+  }
+
+  .on-ink :focus-visible {
+    outline-color: rgb(var(--onink));
+  }
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-[1280px] px-5 sm:px-8 lg:px-10;
+  }
+
+  /* Label/Eyebrow */
+  .label {
+    @apply text-eyebrow uppercase;
+  }
+
+  /* Italic accent words (Accent/Display Italic) */
+  .accent-italic {
+    @apply font-accent font-semibold italic text-brand;
+    letter-spacing: -0.015em;
+    font-variation-settings: 'SOFT' 0, 'WONK' 1;
+  }
+
+  .card {
+    @apply rounded-lg border border-line bg-canvas shadow-card;
+  }
+
+  .card-interactive {
+    @apply transition-[transform,box-shadow,border-color] duration-200;
+  }
+
+  .tag {
+    @apply inline-flex items-center gap-1.5 rounded-pill border border-line bg-subtle px-3 py-1 text-[13px] font-semibold leading-none text-body;
+  }
+
+  .tag-accent {
+    @apply border-brand-border bg-brand-subtle text-brand;
+  }
+
+  .tag-on-ink {
+    @apply border-ink-line bg-ink-raised text-onink-soft;
+  }
+
+  /* Hide scrollbars on swipe carousels while keeping them scrollable. */
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Hover lift only on devices that can hover — avoids sticky hover on touch. */
+@media (hover: hover) {
+  .card-interactive:hover {
+    @apply -translate-y-0.5 border-line-strong shadow-raised;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+  .card-interactive:hover {
+    transform: none !important;
+  }
+}
